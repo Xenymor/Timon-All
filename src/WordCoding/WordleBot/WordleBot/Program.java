@@ -15,7 +15,7 @@ public class Program {
         Bot bot = new Bot(Files.readAllLines(Path.of("src/WordCoding/WordleBot/Wordle/words.txt")));
 
         //Remove line to use full dictionary as possible solutions
-        bot.setSolutions(Files.readAllLines(Path.of("src/WordCoding/WordleBot/Wordle/solutions.txt")));
+        //bot.setSolutions(Files.readAllLines(Path.of("src/WordCoding/WordleBot/Wordle/solutions.txt")));
 
         Scanner scanner = new Scanner(System.in);
         System.out.println("Finished Setup");
